@@ -1,0 +1,6 @@
+@MahueApp.Api_HostAddress = http://localhost:5183
+
+GET {{MahueApp.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
